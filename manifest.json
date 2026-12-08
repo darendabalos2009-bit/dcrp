@@ -8,11 +8,6 @@
    "sha256": "841255ab85e40ee60eb490c4fd118863445b8cb82b87b39325a9402b152e18cb"
   },
   {
-   "path":  "SE_FixTextures.asi",
-    "size":  4610048,
-    "sha256":  "48ba71b47b0092a218837b3e8ac1d89e2aa818d9975e424f8419360176c0950d"
-  },
-  {
    "path": "anim/ped.ifp",
    "size": 1433248,
    "sha256": "f7483f49080a0f833dc73ef09aa2224f99a9e90757fa5c2b7db5505cbef33eac"
@@ -10458,11 +10453,6 @@
    "sha256": "5a25dfb38743e42b46f7979941f9fa8a1201788e91f991975dfed997aa4db605"
   },
   {
-   "path": "data/surfinfo.dat",
-   "size": 28134,
-   "sha256": "8e1573b708d8978b04517fae027c1cb7a4dd5e2ccde3b9964f2d992def4ee12d"
-  },
-  {
    "path": "data/timecyc.dat",
    "size": 40037,
    "sha256": "0efce1a3d36aac22bf5276f65f7a8aa411ce34bdcbe5128cef4c800f82d5754b"
@@ -10746,6 +10736,11 @@
    "path": "eax.dll",
    "size": 188416,
    "sha256": "b2da4f1e47ef8054c8390ead0b97d1fbb0c547245b79b8861cfa92ce9ef153fb"
+  },
+  {
+   "path": "fastman92limitAdjuster_GTASA.ini",
+   "size": 16387,
+   "sha256": "f0d1eed7d62abcd7fd2e6a2d967dbdcb6b94bcb99bac2e3552fb9b9a21f575f6"
   },
   {
    "path": "gta_sa.exe",
@@ -19172,7 +19167,12 @@
    "size": 1472424,
    "sha256": "2410043bec0607da6b1c2447f1a867695fb75ebae6c4681e4e8cc486cce4c34b"
   },
-    {
+  {
+   "path": "SE_FixTextures.asi",
+   "size": 27648,
+   "sha256": "9197acee833019a8831875dd5e4876883e312921b00a37815d6777c5be481e67"
+  },
+  {
    "path": "SE_MultiSamplingFix.asi",
    "size": 33280,
    "sha256": "23880ad357a14e7bb828c0991cc1dd9992ad63869850a69a4a46f38ce69f8da8"
