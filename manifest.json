@@ -10748,11 +10748,6 @@
    "sha256": "b2da4f1e47ef8054c8390ead0b97d1fbb0c547245b79b8861cfa92ce9ef153fb"
   },
   {
-   "path": "fastman92limitAdjuster_GTASA.ini",
-   "size": 16387,
-   "sha256": "f0d1eed7d62abcd7fd2e6a2d967dbdcb6b94bcb99bac2e3552fb9b9a21f575f6"
-  },
-  {
    "path": "gta_sa.exe",
    "size": 14383616,
    "sha256": "66160c1f4f64d0eb4c945bda8a3846f325bd3a480ba8e327acdfd00c3ca6f261"
